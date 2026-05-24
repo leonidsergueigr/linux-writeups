@@ -92,6 +92,25 @@ This marks the transition from kernel initialization to operational system.
 
 ---
 
+## Common failure points
+
+- GRUB misconfiguration → system does not boot
+- Kernel panic → hardware or driver issue
+- Broken initramfs → root filesystem not found
+- systemd service failure → system boots but no login
+
+---
+
+## Why this matters
+
+Understanding the boot process is essential for:
+- debugging boot failures
+- diagnosing systemd service issues
+- understanding kernel vs user space responsibilities
+- working with servers and cloud systems
+
+---
+
 ## Key takeaway
 
 Linux boot is not a single event, but a layered chain of responsibility:
